@@ -53,3 +53,24 @@ Gemini-powered conversational guidance with user consent; PDF/DOCX resume parsin
 ## Author
 Submitted by: **Uttkarsh Mishra**  
 Team: Individual submission (add other members only with their consent and details).
+
+
+## 📸 Application Screenshots
+
+### 1. Homepage
+![AI CareerMate Homepage](assets/screenshots/homepage.png)
+
+### 2. Resume Analyzer
+![Resume Analyzer](assets/screenshots/resume-analyzer.png)
+
+### 3. Career Recommendations
+![Career Recommendations](assets/screenshots/career-recommendations.png)
+
+### 4. Personalized Learning Path
+![Learning Path](assets/screenshots/learning-path.png)
+
+### 5. Student Insights Dashboard
+![Student Insights](assets/screenshots/student-insights.png)
+
+### 6. AI Interview Preparation
+![AI Interview Preparation](assets/screenshots/AI-Interview-Preparation-Assistant.png)
