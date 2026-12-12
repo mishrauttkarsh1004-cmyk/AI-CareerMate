@@ -1,0 +1,9 @@
+1) Extract the ZIP.
+2) Open the AI-CareerMate folder in VS Code.
+3) Open Terminal in VS Code.
+4) Run: py -m venv .venv
+5) Run: .venv\Scripts\activate
+6) Run: pip install -r requirements.txt
+7) Run: streamlit run app.py
+8) Open http://localhost:8501
+9) Capture genuine screenshots from the running app and replace the screenshot placeholders in the documentation before submission.
